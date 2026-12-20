@@ -1,5 +1,4 @@
 # uLLSAM
-Official Implement of uLLSAM, our paper is available at https://arxiv.org/abs/2505.10769.
 
 # News 🚀🚀🚀
 
